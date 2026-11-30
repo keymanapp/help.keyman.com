@@ -6,7 +6,7 @@
 #
 name: Auto Approve and Merge PRs from keyman-server
 
-on: pull_request_target
+on: pull_request
 
 jobs:
   auto-approve:
