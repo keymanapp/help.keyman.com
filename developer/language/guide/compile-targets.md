@@ -28,7 +28,7 @@ do not correspond as obviously to the compiler types as might be expected.
 If any other compile targets are found, the line will be ignored. This allows for forward
 compatibility with future targets. Other known targets are:
 
-* `$weaver:` SILKey (legacy Keyman clone for Mac OS 9 and earlier), replaced by Keyman for macOS
+* `$weaver:` SILKey (legacy Keyman clone for Mac OS 9 and earlier), replaced by Keyman for Mac
 * `$kmfl:` KMFL - Keyman clone for Linux, replaced by Keyman for Linux
 
 Compile targets function slightly differently to the `platform()` statements:
