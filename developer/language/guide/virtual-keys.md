@@ -255,15 +255,16 @@ The possible shift codes (modifier keys) are:
 
 #### Recommended modifier keys
 
-In practice, we recommend that you make use of only following modifier keys (alone or in combination): 
+In practice, we recommend that you make use of only following modifier keys (alone or in combination):
 * `SHIFT`
 * `RALT`
 * `CAPS`
 * `NCAPS`
 
-The left <kbd>Control</kbd> and left <kbd>Alt</kbd> modifiers should be reserved for system 
-functions (such as hotkeys), and the Right <kbd>Control</kbd> key is not present on many laptop 
-keyboards. Similarly, do not use `ALT` or `CTRL` modifiers which match either side.
+The left <kbd>Control</kbd> and left <kbd>Alt</kbd> modifiers should be reserved for system
+functions (such as hotkeys), and the Right <kbd>Control</kbd> key is not present on many laptop
+keyboards. Similarly, avoid use of `ALT` or `CTRL` modifiers, as these match both left-hand and
+right-hand modifiers, and thus have the same problem of overriding many common system hotkeys.
 
 #### Using Right Alt / AltGr {#using-right-alt-altgr .title}
 
