@@ -10,7 +10,7 @@ on: pull_request
 
 jobs:
   auto-approve:
-    if: github.event.pull_request.repo.owner.name == 'keymanapp' && github.actor == 'keyman-server' && startsWith(github.head_ref, 'auto/')
+    if: github.event.pull_request.repo.owner.login == 'keymanapp' && github.actor == 'keyman-server' && startsWith(github.head_ref, 'auto/')
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ secrets.AUTO_PR_APPROVAL_BY_KEYMAN_STATUS }}
