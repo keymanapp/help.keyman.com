@@ -68,7 +68,7 @@ Currently, the compile targets can be broken down into two categories:
 
 .kmx file
 :   A binary keyboard file installable into desktop platforms (Keyman
-    Desktop, Keyman for macOS, and Keyman for Linux)
+    Desktop, Keyman for Mac, and Keyman for Linux)
 
 .js file
 :   A JavaScript keyboard file installable into Keyman Engine for Web,

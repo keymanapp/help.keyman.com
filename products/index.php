@@ -26,9 +26,9 @@ $pagestyle = '#section2 .wrapper { overflow-x: inherit }';
     <div class="product" id="product-macosx">
         <a href="mac">
             <img src="<?php echo cdn("img/icon-mac.png"); ?>" />
-            <h3>Keyman for macOS</h3>
+            <h3>Keyman for Mac</h3>
             <p>
-                Type in your language in all your favourite software applications for macOS.
+                Type in your language in all your favourite software applications for Mac.
             </p>
         </a>
     </div>
