@@ -10,7 +10,14 @@ on: pull_request
 
 jobs:
   auto-approve:
-    if: github.event.pull_request.repo.owner.login == 'keymanapp' && github.actor == 'keyman-server' && startsWith(github.head_ref, 'auto/')
+    # This test is here for safety, to prevent us accidentally approving and
+    # merging pull requests which don't meet our automatic merge requirements.
+    #
+    # Important: this test does not provide security; security is provided by
+    # GitHub as secrets are not available to forks. A PR from a fork can delete
+    # this test and the action will run, but without a valid GH_TOKEN it won't
+    # succeed.
+    if: github.event.pull_request.head.repo.owner.login == 'keymanapp' && github.actor == 'keyman-server' && startsWith(github.head_ref, 'auto/')
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ secrets.AUTO_PR_APPROVAL_BY_KEYMAN_STATUS }}
