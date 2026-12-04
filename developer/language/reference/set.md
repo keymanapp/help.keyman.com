@@ -52,7 +52,7 @@ The `set()` statement can be used in keyboards on all platforms.
 
 ## Version history
 
-Keyman for macOS 11.0.221 added support for `if()`, `set()`, `save()` and `reset()` for variable stores.
+Keyman for Mac 11.0.221 added support for `if()`, `set()`, `save()` and `reset()` for variable stores.
 
 The `set()` statement was introduced in Keyman 8.0.
 

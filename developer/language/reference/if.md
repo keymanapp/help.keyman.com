@@ -103,7 +103,7 @@ through a configuration user interface.
 
 ## Version history
 
-Keyman for macOS 11.0.221 added support for `if()`, `set()`, `save()` and `reset()`
+Keyman for Mac 11.0.221 added support for `if()`, `set()`, `save()` and `reset()`
 for variable stores.
 
 Keyman 9.0: Added support for variable system stores.
