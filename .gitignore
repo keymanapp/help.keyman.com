@@ -25,3 +25,6 @@ _control/debug
 # Cache of keyboard metadata, deleted on site rebuild
 keyboard/index.cache
 .phpunit.result.cache
+
+# local environment
+resources/env.inc.php
