@@ -60,6 +60,11 @@ The host machine needs the following apps installed:
 
   </details>
 
+### Local environment
+
+* (optional) set Sentry DSN in resources/env.inc.php; see
+  shared-sites/_common/SiteEnvironment.php for details
+
 ### Actions
 
 #### Build the Docker image
